@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/codeguy-Slim/." isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/markbaker/complex/classes/src" isTestSource="false" packagePrefix="Complex\" />
+      <sourceFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/markbaker/matrix/classes/src" isTestSource="false" packagePrefix="Matrix\" />
+      <sourceFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/markbaker/matrix/unitTests/classes/src" isTestSource="true" packagePrefix="MatrixTest\" />
+      <sourceFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/phpoffice/phpspreadsheet/src/PhpSpreadsheet" isTestSource="false" packagePrefix="PhpOffice\PhpSpreadsheet\" />
+      <sourceFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/phpoffice/phpspreadsheet/tests/PhpSpreadsheetTests" isTestSource="true" packagePrefix="PhpOffice\PhpSpreadsheetTests\" />
+      <sourceFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/psr/simple-cache/src" isTestSource="false" packagePrefix="Psr\SimpleCache\" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/doctrine/instantiator" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/myclabs/deep-copy" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phar-io/manifest" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phar-io/version" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phpunit/php-code-coverage" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phpunit/php-file-iterator" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phpunit/php-text-template" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phpunit/php-timer" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phpunit/php-token-stream" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/phpunit/phpunit" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/code-unit-reverse-lookup" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/comparator" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/diff" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/environment" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/exporter" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/global-state" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/object-enumerator" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/object-reflector" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/recursion-context" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/resource-operations" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/type" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/sebastian/version" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/classes/adodb/vendor/theseer/tokenizer" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/codeguy-Slim/Slim" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/codeguy-Slim/tests" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/font/makefont" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/markbaker/complex" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/markbaker/matrix" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/phpjobscheduler/pjsfiles" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/phpoffice/phpspreadsheet" />
+      <excludeFolder url="file://$MODULE_DIR$/StatEduc_CRISE_CMR/server-side/lib/psr/simple-cache" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
